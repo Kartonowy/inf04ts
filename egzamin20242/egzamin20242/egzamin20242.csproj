@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="resources\Data.txt" />
+    <None Remove="resources\obraz.png" />
+    <None Remove="resources\obraz2.png" />
+    <None Remove="resources\obraz2alt.png" />
+    <None Remove="resources\obraz3.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="resources\Data.txt" />
+    <Resource Include="resources\obraz.png" />
+    <Resource Include="resources\obraz2alt.png" />
+    <Resource Include="resources\obraz3.png" />
+  </ItemGroup>
+
+</Project>
